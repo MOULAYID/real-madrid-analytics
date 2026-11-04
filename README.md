@@ -1,6 +1,15 @@
 # Real Madrid Financial Intelligence & Strategic Analytics Platform
 
-A professional-grade, 100% Pure Python interactive sports finance analytics system built for executives, sports investors, and football finance analysts. The dashboard evaluates Real Madrid CF's financial transformation, revenue engines, cost efficiency, squad investment ROI, Santiago Bernabéu renovation business impact, downside stress testing, 3-statement cash flow decomposition, and European elite club benchmarking across 10+ seasons (2014/15 – 2024/25) with 3-season ML forecasts.
+[**Open interactive dashboard**](https://moulayid.github.io/real-madrid-analytics/) · [Report a bug](https://github.com/MOULAYID/real-madrid-analytics/issues/new) · [Suggest an improvement](https://github.com/MOULAYID/real-madrid-analytics/issues/new) · [More projects](https://github.com/MOULAYID)
+
+[Quick start](#quick-start) · [Contributing](#contributing) · [Follow the project](#follow-the-project)
+
+![real-madrid-analytics dashboard preview](https://raw.githubusercontent.com/MOULAYID/MOULAYID/main/assets/previews/realmadrid.png)
+
+<sub>Dashboard capture from the profile’s existing preview assets; open the demo above to explore.</sub>
+
+
+A portfolio project exploring sports finance through a Python analytics pipeline, API, and interactive Streamlit dashboard. The dashboard evaluates Real Madrid CF's financial transformation, revenue engines, cost efficiency, squad investment ROI, Santiago Bernabéu renovation business impact, downside stress testing, 3-statement cash flow decomposition, and European elite club benchmarking across 10+ seasons (2014/15 – 2024/25) with 3-season ML forecasts.
 
 ---
 
@@ -52,13 +61,21 @@ A professional-grade, 100% Pure Python interactive sports finance analytics syst
 
 ---
 
+<a id="quick-start"></a>
+
 ## 🚀 Quick Start Guide
 
 ### 1. Installation
 
-Install Python dependencies:
+Clone the repository and install Python dependencies:
+
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/MOULAYID/real-madrid-analytics.git
+cd real-madrid-analytics
+python -m venv .venv
+# macOS/Linux: source .venv/bin/activate
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
 
 ### 2. Run Data Pipeline & Launch App
@@ -143,3 +160,16 @@ python -m http.server 8080 --directory docs
 Open `http://localhost:8080`. Rebuild the snapshot after changing the data or analytics routes. The snapshot includes historical data and modelled values already present in the project; this change does not verify their real-world accuracy.
 
 The publishing workflow runs Python tests and browser checks before deploying. Browser checks cover all eight tabs, season selection, CSV export, raw-HTML leakage, and desktop/mobile overflow in the public and Streamlit dashboards. Review screenshots are published under `previews/` after a successful build.
+
+
+## Contributing
+
+Try the dashboard, then [open an issue](https://github.com/MOULAYID/real-madrid-analytics/issues) with a reproducible bug, a data-quality question, or a suggested analysis. For code changes, explain the intended change and validation in your pull request.
+
+## Follow the project
+
+Star this repository to bookmark it, or [follow @MOULAYID](https://github.com/MOULAYID) for more analytics projects. To receive repository notifications, use GitHub’s **Watch** menu and choose the updates you want.
+
+## Acknowledgments
+
+README navigation, preview, setup, and contribution structure adapted from [Best README Template](https://github.com/othneildrew/Best-README-Template).
