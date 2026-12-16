@@ -1,5 +1,13 @@
 # Real Madrid Financial Intelligence & Strategic Analytics Platform
 
+This sports finance case study explores Real Madrid CF’s revenue, costs, squad investment, and stadium economics through a Python pipeline, a FastAPI service, and a Streamlit dashboard.
+
+## Start here
+
+- [Analytical insights](analytical_insights.md) summarize the business questions and findings.
+- [API entry point](backend/main.py) and [Streamlit application](dashboard/app.py) show the separation between data delivery and presentation.
+- [Pipeline tests](tests/test_pipeline.py) show the checks in the repository. Treat forward-looking scenarios as model outputs under stated assumptions.
+
 [**Open interactive dashboard**](https://moulayid.github.io/real-madrid-analytics/) · [Report a bug](https://github.com/MOULAYID/real-madrid-analytics/issues/new) · [Suggest an improvement](https://github.com/MOULAYID/real-madrid-analytics/issues/new) · [More projects](https://github.com/MOULAYID)
 
 [Quick start](#quick-start) · [Contributing](#contributing) · [Follow the project](#follow-the-project)
